@@ -1,0 +1,30 @@
+{
+  "patient": {"id": "p-001"},
+  "conditions": [
+    {"resourceType": "Condition", "coding": [{"system": "http://hl7.org/fhir/sid/icd-10-cm", "code": "I25.10"}]}
+  ],
+  "observations": [
+    {
+      "resourceType": "Observation",
+      "category": "laboratory",
+      "coding": [{"system": "http://loinc.org", "code": "13457-7"}],
+      "name": "LDL-C",
+      "value": 95,
+      "unit": "mg/dL",
+      "effectiveDateTime": "2026-05-10"
+    },
+    {
+      "resourceType": "Observation",
+      "category": "laboratory",
+      "coding": [{"system": "http://loinc.org", "code": "13457-7"}],
+      "name": "LDL-C",
+      "value": 130,
+      "unit": "mg/dL",
+      "effectiveDateTime": "2026-04-01"
+    }
+  ],
+  "medications": [
+    {"name": "High intensity statin", "coding": [{"code": "617320"}]},
+    {"name": "Ezetimibe", "coding": [{"code": "352304"}]}
+  ]
+}
